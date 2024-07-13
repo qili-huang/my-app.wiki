@@ -54,7 +54,7 @@ const Users = [
 2.查询单个用户:根据id查询单个用户 <br />
     URL: http://localhost:3000/users/:id <br />
     请求方式：GET <br />
-    请求参数：id:`number 用户id` <br />
+    请求参数：id:`number (用户id)` <br />
     响应成功： <br />
     status：200 OK <br />
     响应体：`Object` <br />
@@ -79,7 +79,7 @@ error：User not found<br />
 3.增加用户：接收用户数据并添加到用户列表 <br />
     URL: http://localhost:3000/users <br />
     请求方式: POST <br />
-    请求参数：name `string 用户名称`，age `number 年龄` 示例：{"name":"name","age":age} <br />
+    请求参数：name `string (用户名称)`，age `number (年龄)` 示例：{"name":"name","age":age} <br />
     响应成功： <br />
     status：201 Created <br />
     响应体：`Object` <br />
@@ -96,7 +96,7 @@ error：User not found<br />
 4.删除用户：根据id删除指定用户信息 <br />
     URL: http://localhost:3000/users/:id <br />
     请求方式: DELETE <br />
-    请求参数：id `number 用户id`）  <br />
+    请求参数：id `number (用户id)`  <br />
     响应成功： <br />
     status：200 OK <br />
     响应体：`Object` <br />
@@ -116,7 +116,7 @@ error：User not found<br />
 5.修改用户：根据id修改用户信息 <br />
     URL: http://localhost:3000/users/:id <br />
     请求方式: PUT <br />
-    请求参数：id `number 用户id`，name `string 修改后的用户名称`，age `number 修改后的年龄`） <br />
+    请求参数：id `number (用户id)`，name `string (修改后的用户名称)`，age `number (修改后的年龄)` <br />
     响应成功： <br />
     status：200 OK <br />
     响应体：`Object` <br />
